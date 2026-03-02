@@ -1,0 +1,8 @@
+*.xlsx
+*.csv
+*.png
+*.RData
+.Rhistory
+.RData
+*.Rproj
+bypass-paywalls*
